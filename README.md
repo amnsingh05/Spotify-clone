@@ -57,9 +57,8 @@ This project serves as a practical demonstration of my front-end development ski
 
 All HTML and CSS code in this project has been written manually by me as part of my learning and development journey. The purpose of this project is to practice and showcase my web development skills through hands-on implementation.
 
-## 📸 Preview
-
-Add screenshots of your project here.
+<h2>📸 Preview</h2>
+<img src="assets\Screenshot 2026-06-16 123139.png" alt="Spotify Clone" width="70%">
 
 ## 🔮 Future Improvements
 
